@@ -1,0 +1,276 @@
+<meta name='viewport' content='width=device-width, initial-scale=1'/><!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>XSD Beats</title>
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family:'Arial',sans-serif; background-color:#0d0d0d; color:#fff; }
+
+    body::before {
+      content:""; position:fixed; top:0; left:0; width:100%; height:100%;
+      background:linear-gradient(270deg,#ff0055,#4400ff,#00ffcc,#ff0055);
+      background-size:800% 800%; z-index:-1; animation:gradient 20s ease infinite;
+    }
+    @keyframes gradient {
+      0%{background-position:0% 50%;}
+      50%{background-position:100% 50%;}
+      100%{background-position:0% 50%;}
+    }
+
+    header { text-align:center; padding:60px 20px; background-color:rgba(0,0,0,0.6); backdrop-filter:blur(5px); }
+    header h1{ font-size:3em; margin-bottom:10px; }
+    header p{ font-size:1.2em; margin-bottom:20px; }
+    .btn {
+      display:inline-block; padding:12px 25px; margin:5px;
+      background-color:#ff0055; color:#fff; text-decoration:none;
+      border-radius:8px; font-weight:bold; transition:0.3s;
+    }
+    .btn:hover { background-color:#ff44aa; transform:scale(1.05); }
+
+    .beats-container { padding:40px 20px; display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); gap:20px; }
+    .beat { background-color:rgba(30,30,30,0.8); border-radius:12px; padding:15px; transition:0.3s; }
+    .beat:hover { transform:translateY(-10px) scale(1.05); box-shadow:0 0 20px #ff0055,0 0 40px #ff44aa; }
+    .beat iframe { width:100%; border-radius:10px; margin-bottom:10px; border:2px solid #ff0055; }
+    .beat h3 { margin:5px 0; font-size:1.3em; }
+    .beat p { margin:5px 0 10px 0; font-weight:bold; color:#ff77aa; }
+
+    .about { background-color:rgba(0,0,0,0.6); padding:50px 20px; text-align:center; backdrop-filter:blur(5px); }
+    .about h2 { font-size:2em; margin-bottom:20px; color:#ff0055; }
+    .about p { font-size:1.1em; line-height:1.6; }
+
+    footer { background-color:rgba(20,20,20,0.9); text-align:center; padding:20px; font-size:0.9em; color:#ff77aa; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>XSD Beats</h1>
+    <p>Beats originales listos para tus proyectos</p>
+    <a class="btn" href="https://instagram.com/xsd_beats" target="_blank">Envíame un DM en Instagram</a>
+  </header>
+
+  <section class="beats-container">
+
+    <!-- Beat 1 -->
+    <div class="beat">
+      <iframe height="180" src="https://www.youtube.com/embed/GzpEcn7ll1k" title="Beat 1" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      <h3>Beat 1</h3>
+      <p>Precio: 25 USD</p>
+      <a class="btn" href="https://instagram.com/xsd_beats" target="_blank">Comprar / DM</a>
+    </div>
+
+    <!-- Beat 2 -->
+    <div class="beat">
+      <iframe height="180" src="https://www.youtube.com/embed/2X9V_9tOrSk" title="Beat 2" frameborder="0" allowfullscreen></iframe>
+      <h3>Beat 2</h3>
+      <p>Precio: 25 USD</p>
+      <a class="btn" href="https://instagram.com/xsd_beats" target="_blank">Comprar / DM</a>
+    </div>
+
+    <!-- Beat 3 -->
+    <div class="beat">
+      <iframe height="180" src="https://www.youtube.com/embed/ispYdNUV2Rs" title="Beat 3" frameborder="0" allowfullscreen></iframe>
+      <h3>Beat 3</h3>
+      <p>Precio: 25 USD</p>
+      <a class="btn" href="https://instagram.com/xsd_beats" target="_blank">Comprar / DM</a>
+    </div>
+
+    <!-- Beat 4 -->
+    <div class="beat">
+      <iframe height="180" src="https://www.youtube.com/embed/mm76nc_25sc" title="Beat 4" frameborder="0" allowfullscreen></iframe>
+      <h3>Beat 4</h3>
+      <p>Precio: 25 USD</p>
+      <a class="btn" href="https://instagram.com/xsd_beats" target="_blank">Comprar / DM</a>
+    </div>
+
+    <!-- Beat 5 -->
+    <div class="beat">
+      <iframe height="180" src="https://www.youtube.com/embed/2ei-c5Tgvuc" title="Beat 5" frameborder="0" allowfullscreen></iframe>
+      <h3>Beat 5</h3>
+      <p>Precio: 25 USD</p>
+      <a class="btn" href="https://instagram.com/xsd_beats" target="_blank">Comprar / DM</a>
+    </div>
+
+    <!-- Beat 6 -->
+    <div class="beat">
+      <iframe height="180" src="https://www.youtube.com/embed/P8en2kR78js" title="Beat 6" frameborder="0" allowfullscreen></iframe>
+      <h3>Beat 6</h3>
+      <p>Precio: 25 USD</p>
+      <a class="btn" href="https://instagram.com/xsd_beats" target="_blank">Comprar / DM</a>
+    </div>
+
+    <!-- Beat 7 -->
+    <div class="beat">
+      <iframe height="180" src="https://www.youtube.com/embed/owrYoCNC92k" title="Beat 7" frameborder="0" allowfullscreen></iframe>
+      <h3>Beat 7</h3>
+      <p>Precio: 25 USD</p>
+      <a class="btn" href="https://instagram.com/xsd_beats" target="_blank">Comprar / DM</a>
+    </div>
+
+    <!-- Beat 8 -->
+    <div class="beat">
+      <iframe height="180" src="https://www.youtube.com/embed/-lKyeEcDxwk" title="Beat 8" frameborder="0" allowfullscreen></iframe>
+      <h3>Beat 8</h3>
+      <p>Precio: 25 USD</p>
+      <a class="btn" href="https://instagram.com/xsd_beats" target="_blank">Comprar / DM</a>
+    </div>
+
+    <!-- Beat 9 -->
+    <div class="beat">
+      <iframe height="180" src="https://www.youtube.com/embed/jUmLtTN_SO4" title="Beat 9" frameborder="0" allowfullscreen></iframe>
+      <h3>Beat 9</h3>
+      <p>Precio: 25 USD</p>
+      <a class="btn" href="https://instagram.com/xsd_beats" target="_blank">Comprar / DM</a>
+    </div>
+
+    <!-- Beat 10 -->
+    <div class="beat">
+      <iframe height="180" src="https://www.youtube.com/embed/G1U-CFyAdUU" title="Beat 10" frameborder="0" allowfullscreen></iframe>
+      <h3>Beat 10</h3>
+      <p>Precio: 25 USD</p>
+      <a class="btn" href="https://instagram.com/xsd_beats" target="_blank">Comprar / DM</a>
+    </div>
+
+    <!-- Beat 11 -->
+    <div class="beat">
+      <iframe height="180" src="https://www.youtube.com/embed/ncpntdu662E" title="Beat 11" frameborder="0" allowfullscreen></iframe>
+      <h3>Beat 11</h3>
+      <p>Precio: 25 USD</p>
+      <a class="btn" href="https://instagram.com/xsd_beats" target="_blank">Comprar / DM</a>
+    </div>
+
+    <!-- Beat 12 -->
+    <div class="beat">
+      <iframe height="180" src="https://www.youtube.com/embed/7H7mMTffMTE" title="Beat 12" frameborder="0" allowfullscreen></iframe>
+      <h3>Beat 12</h3>
+      <p>Precio: 25 USD</p>
+      <a class="btn" href="https://instagram.com/xsd_beats" target="_blank">Comprar / DM</a>
+    </div>
+
+    <!-- Beat 13 -->
+    <div class="beat">
+      <iframe height="180" src="https://www.youtube.com/embed/dr0SWBrInck" title="Beat 13" frameborder="0" allowfullscreen></iframe>
+      <h3>Beat 13</h3>
+      <p>Precio: 25 USD</p>
+      <a class="btn" href="https://instagram.com/xsd_beats" target="_blank">Comprar / DM</a>
+    </div>
+
+    <!-- Beat 14 -->
+    <div class="beat">
+      <iframe height="180" src="https://www.youtube.com/embed/ONMC2Ndx9fg" title="Beat 14" frameborder="0" allowfullscreen></iframe>
+      <h3>Beat 14</h3>
+      <p>Precio: 25 USD</p>
+      <a class="btn" href="https://instagram.com/xsd_beats" target="_blank">Comprar / DM</a>
+    </div>
+
+    <!-- Beat 15 -->
+    <div class="beat">
+      <iframe height="180" src="https://www.youtube.com/embed/-TTZ3-T3PIo" title="Beat 15" frameborder="0" allowfullscreen></iframe>
+      <h3>Beat 15</h3>
+      <p>Precio: 25 USD</p>
+      <a class="btn" href="https://instagram.com/xsd_beats" target="_blank">Comprar / DM</a>
+    </div>
+
+    <!-- Beat 16 -->
+    <div class="beat">
+      <iframe height="180" src="https://www.youtube.com/embed/V2CEeJu6z2s" title="Beat 16" frameborder="0" allowfullscreen></iframe>
+      <h3>Beat 16</h3>
+      <p>Precio: 25 USD</p>
+      <a class="btn" href="https://instagram.com/xsd_beats" target="_blank">Comprar / DM</a>
+    </div>
+
+    <!-- Beat 17 -->
+    <div class="beat">
+      <iframe height="180" src="https://www.youtube.com/embed/laGfUeHVt4s" title="Beat 17" frameborder="0" allowfullscreen></iframe>
+      <h3>Beat 17</h3>
+      <p>Precio: 25 USD</p>
+      <a class="btn" href="https://instagram.com/xsd_beats" target="_blank">Comprar / DM</a>
+    </div>
+
+    <!-- Beat 18 -->
+    <div class="beat">
+      <iframe height="180" src="https://www.youtube.com/embed/K2wnbTNg_vM" title="Beat 18" frameborder="0" allowfullscreen></iframe>
+      <h3>Beat 18</h3>
+      <p>Precio: 25 USD</p>
+      <a class="btn" href="https://instagram.com/xsd_beats" target="_blank">Comprar / DM</a>
+    </div>
+
+    <!-- Beat 19 -->
+    <div class="beat">
+      <iframe height="180" src="https://www.youtube.com/embed/Y5RAnEfwGiw" title="Beat 19" frameborder="0" allowfullscreen></iframe>
+      <h3>Beat 19</h3>
+      <p>Precio: 25 USD</p>
+      <a class="btn" href="https://instagram.com/xsd_beats" target="_blank">Comprar / DM</a>
+    </div>
+
+    <!-- Beat 20 -->
+    <div class="beat">
+      <iframe height="180" src="https://www.youtube.com/embed/op0vnuPMalY" title="Beat 20" frameborder="0" allowfullscreen></iframe>
+      <h3>Beat 20</h3>
+      <p>Precio: 25 USD</p>
+      <a class="btn" href="https://instagram.com/xsd_beats" target="_blank">Comprar / DM</a>
+    </div>
+
+    <!-- Beat 21 -->
+    <div class="beat">
+      <iframe height="180" src="https://www.youtube.com/embed/mm76nc_25sc" title="Beat 21" frameborder="0" allowfullscreen></iframe>
+      <h3>Beat 21</h3>
+      <p>Precio: 25 USD</p>
+      <a class="btn" href="https://instagram.com/xsd_beats" target="_blank">Comprar / DM</a>
+    </div>
+
+    <!-- Beat 22 -->
+    <div class="beat">
+      <iframe height="180" src="https://www.youtube.com/embed/P8en2kR78js" title="Beat 22" frameborder="0" allowfullscreen></iframe>
+      <h3>Beat 22</h3>
+      <p>Precio: 25 USD</p>
+      <a class="btn" href="https://instagram.com/xsd_beats" target="_blank">Comprar / DM</a>
+    </div>
+
+    <!-- Beat 23 -->
+    <div class="beat">
+      <iframe height="180" src="https://www.youtube.com/embed/owrYoCNC92k" title="Beat 23" frameborder="0" allowfullscreen></iframe>
+      <h3>Beat 23</h3>
+      <p>Precio: 25 USD</p>
+      <a class="btn" href="https://instagram.com/xsd_beats" target="_blank">Comprar / DM</a>
+    </div>
+
+    <!-- Beat 24 -->
+    <div class="beat">
+      <iframe height="180" src="https://www.youtube.com/embed/dr0SWBrInck" title="Beat 24" frameborder="0" allowfullscreen></iframe>
+      <h3>Beat 24</h3>
+      <p>Precio: 25 USD</p>
+      <a class="btn" href="https://instagram.com/xsd_beats" target="_blank">Comprar / DM</a>
+    </div>
+
+    <!-- Beat 25 -->
+    <div class="beat">
+      <iframe height="180" src="https://www.youtube.com/embed/ONMC2Ndx9fg" title="Beat 25" frameborder="0" allowfullscreen></iframe>
+      <h3>Beat 25</h3>
+      <p>Precio: 25 USD</p>
+      <a class="btn" href="https://instagram.com/xsd_beats" target="_blank">Comprar / DM</a>
+    </div>
+
+    <!-- Beat 26 -->
+    <div class="beat">
+      <iframe height="180" src="https://www.youtube.com/embed/-TTZ3-T3PIo" title="Beat 26" frameborder="0" allowfullscreen></iframe>
+      <h3>Beat 26</h3>
+      <p>Precio: 25 USD</p>
+      <a class="btn" href="https://instagram.com/xsd_beats" target="_blank">Comprar / DM</a>
+    </div>
+
+  </section>
+
+  <section class="about">
+    <h2>Sobre mí</h2>
+    <p>Soy XSD, productor musical y beatmaker. Creo beats originales estilo Detroit y trap, listos para tus proyectos.</p>
+  </section>
+
+  <footer>
+    &copy; 2025 XSD On The Beats
+  </footer>
+
+</body>
+</html>
